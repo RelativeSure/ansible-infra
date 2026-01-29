@@ -1,0 +1,11 @@
+server_name: minikube01.broegger.dk
+datacenter: fsn1
+server_type: cx11
+image: ubuntu-24.04
+# Add appropite ssh key
+# ssh_keys:
+#    -
+user_data: |
+    #cloud-config
+    runcmd:
+      - apt update && apt upgrade -y

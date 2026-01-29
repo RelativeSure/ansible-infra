@@ -1,0 +1,8 @@
+.venv/
+.direnv/
+.envrc
+*.retry
+__pycache__/
+.python-version
+*.log
+*.tmp

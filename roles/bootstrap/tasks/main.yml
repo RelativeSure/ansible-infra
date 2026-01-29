@@ -1,0 +1,8 @@
+- name: Create basic server
+  hetzner.hcloud.server:
+      name: "{{ server_name }}"
+      datacenter: "{{ datacenter }}"
+      server_type: "{{ server_type }}"
+      image: "{{ image }}"
+      ssh_keys: "{{ ssh_keys }}"
+      user_data: "{{ user_data }}"

@@ -1,0 +1,6 @@
+---
+- name: Bootstrap local
+  hosts: local
+  gather_facts: false
+  roles:
+      - bootstrap
